@@ -79,7 +79,7 @@ Run specific script with extension `MyExtension`
 
 In some system environment, there may be circumstances that the mouse events cannot be fully recorded. To settle this, you can run this program as administrator.
 
-## Grammar of scripts
+## Grammar of script
 > Assume that the resolution of screen is `1920 * 1080`
 
 ```
