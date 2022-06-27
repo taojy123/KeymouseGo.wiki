@@ -184,7 +184,8 @@ After adding the import search path, the modules in relative folder can be direc
 Assuming that 'util. py' exists in the 'plugins' folder, the module can be imported directly by
 ```python
 import Util
-` ` `
+```
+
 ### Process control
 
 Several exception are defined for process controlling, which can be raised during execution to fulfill relative functions:
