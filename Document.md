@@ -1,3 +1,5 @@
+## Warning: This document is out-of-date and only works with KeymouseGo v5.1 and versions below.
+
 # Table of content
 * [Usage](#Usage)
   * [Basic operation](#basic-operation)
