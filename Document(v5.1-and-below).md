@@ -218,6 +218,8 @@ You can add the label a line before the specific script:
 
 When raise JumpProcess("label"), the process will jump to the content below the label.
 
+**Warning: Jumping to a given index is not supported in version 5.1, instead it can only jump to a given label.**
+
 The label of the first line is "START".
 
 ### Debug via log
